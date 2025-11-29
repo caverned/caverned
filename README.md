@@ -24,7 +24,7 @@ I'm actively improving through coursework, labs, personal projects and hands-on 
 | Skills I'm growing in | Tools I use |
 |---------------------- |-------------|
 | Python, C, JavaScript | VS Code, Git, Linux, Docker |
-| Web Dev (HTML/CSS/JS) | Notion, Postman, GitHub |
+| Web Dev (HTML/TYPESCRIPT/CSS/JS) | VS Code, GitHub, Git |
 | SQL, MongoDB          | Azure / AWS (learning) |
 | Networking & Security | Wireshark, BurpSuite (beginner) |
 
